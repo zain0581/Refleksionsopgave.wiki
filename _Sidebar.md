@@ -1,2 +1,0 @@
-GUI programmering
-Database Programmering
