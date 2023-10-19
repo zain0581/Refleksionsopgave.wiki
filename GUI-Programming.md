@@ -43,17 +43,8 @@ For at gøre vores biblioteksstyringsapplikation komplet har vi implementeret CR
 
 Disse funktioner giver bibliotekarer mulighed for nemt at administrere bibliotekets ressourcer og giver brugerne mulighed for at interagere med biblioteket på en sømløs måde.
 
-## Bedste Praksis til Angular-UI'er
+Her er et billede, der viser et eksempel på vores CRUD-funktionalitet:
 ![Udklip](https://github.com/zain0581/Refleksionsopgave/assets/97877518/09b8a8f1-1d2a-451a-b274-a09fdabe4868)
-
-
-- **Komponentgenbrug:** Design komponenter, der kan genbruges og er modulære. Genbrug af komponenter på tværs af forskellige dele af applikationen fremmer konsistens og vedligeholdelse.
-
-- **Lazy Loading:** Implementer lazy loading for moduler for at forbedre applikationsydelsen. Lazy loading sikrer, at moduler kun indlæses, når de er nødvendige, hvilket reducerer indlæsningstiden.
-
-- **Optimeret Ydelse:** Vær opmærksom på ændringsdetektion og optimer ydelsen ved hjælp af teknikker som OnPush ændringsdetektionsstrategi og pure rør.
-
-- **Responsivt Design:** Udnyt Angulars fleksible layout eller CSS Grid til responsivt design, der tilpasser sig forskellige skærmstørrelser og orienteringer.
 
 ## Nyttige Ressourcer
 
