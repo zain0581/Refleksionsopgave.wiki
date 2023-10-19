@@ -41,15 +41,9 @@ For at gøre vores biblioteksstyringsapplikation komplet har vi implementeret CR
 - **Opdater (Update):** Rediger oplysninger om eksisterende bøger eller opdater status.
 - **Slet (Delete):** Fjern bøger fra biblioteket efter behov.
 
+Her er et billede, der viser et eksempel på vores CRUD-funktionalitet:
+![image](https://github.com/zain0581/Refleksionsopgave/assets/97877518/7c631527-b8d5-4900-a53a-ca47cc221a29)
+
 Disse funktioner giver bibliotekarer mulighed for nemt at administrere bibliotekets ressourcer og giver brugerne mulighed for at interagere med biblioteket på en sømløs måde.
 
-Her er et billede, der viser et eksempel på vores CRUD-funktionalitet:
-![Udklip](https://github.com/zain0581/Refleksionsopgave/assets/97877518/09b8a8f1-1d2a-451a-b274-a09fdabe4868)
-
-## Nyttige Ressourcer
-
-- [Angular Officiel Dokumentation](https://angular.io/docs)
-- [Angular CLI](https://cli.angular.io/): Kommandolinjegrænseflade til Angular-udvikling.
-- [Angular Material](https://material.angular.io/): Material Design-komponenter til Angular-applikationer.
-
-Ved at følge Angular bedste praksis og udnytte dets kraftfulde funktioner, kombineret med CRUD-operationer, kan du skabe en robust og visuelt tiltalende GUI til dit biblioteksstyringssystem og sikre en fremragende brugeroplevelse for både bibliotekarer og brugere.
+Husk at erstatte "URL_TIL_DIT_BILLEDE" med den faktiske webadresse til dit billedes placering på internettet.
