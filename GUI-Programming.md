@@ -1,8 +1,8 @@
-# GUI-programmering med Angular til Biblioteksstyringssystemer
+# GUI-Programmering med Angular til Biblioteksstyringssystemer
 
 Velkommen til vores GitHub Wiki-side dedikeret til GUI-programmering ved brug af Angular-frameworket til biblioteksstyringssystemer. Angular er et kraftfuldt og bredt anvendt front-end-framework, der giver udviklere mulighed for at opbygge dynamiske og responsive brugergrænseflader. I denne vejledning vil vi udforske, hvordan man udnytter Angular til at skabe interaktive og brugervenlige grænseflader til din biblioteksstyringsapplikation.
 
-## Kom godt i gang med Angular
+## Getting Started with Angular
 
 Angular er baseret på TypeScript og tilbyder en komponentbaseret arkitektur. Her er nogle centrale begreber at forstå, når du arbejder med Angular:
 
@@ -32,6 +32,17 @@ Angulas kraftfulde router muliggør oprettelse af en single-page application (SP
 
 Angular tilbyder robuste mekanismer til formularhåndtering, herunder formularvalidering og fejlhåndtering. Du kan oprette komplekse formularer til opgaver som brugerregistrering eller bogtjek og sikre dataintegritet.
 
+## CRUD-Funktioner i Biblioteksstyringssystemet
+
+For at gøre vores biblioteksstyringsapplikation komplet har vi implementeret CRUD-funktioner:
+
+- **Opret (Create):** Tilføj nye bøger til biblioteket med relevant information.
+- **Læs (Read):** Søg efter bøger, vis detaljer om bøger og se tilgængelighed.
+- **Opdater (Update):** Rediger oplysninger om eksisterende bøger eller opdater status.
+- **Slet (Delete):** Fjern bøger fra biblioteket efter behov.
+
+Disse funktioner giver bibliotekarer mulighed for nemt at administrere bibliotekets ressourcer og giver brugerne mulighed for at interagere med biblioteket på en sømløs måde.
+
 ## Bedste Praksis til Angular-UI'er
 
 - **Komponentgenbrug:** Design komponenter, der kan genbruges og er modulære. Genbrug af komponenter på tværs af forskellige dele af applikationen fremmer konsistens og vedligeholdelse.
@@ -48,4 +59,4 @@ Angular tilbyder robuste mekanismer til formularhåndtering, herunder formularva
 - [Angular CLI](https://cli.angular.io/): Kommandolinjegrænseflade til Angular-udvikling.
 - [Angular Material](https://material.angular.io/): Material Design-komponenter til Angular-applikationer.
 
-Ved at følge Angular bedste praksis og udnytte dets kraftfulde funktioner kan du skabe en robust og visuelt tiltalende GUI til dit biblioteksstyringssystem og sikre en fremragende brugeroplevelse for både bibliotekarer og brugere.
+Ved at følge Angular bedste praksis og udnytte dets kraftfulde funktioner, kombineret med CRUD-operationer, kan du skabe en robust og visuelt tiltalende GUI til dit biblioteksstyringssystem og sikre en fremragende brugeroplevelse for både bibliotekarer og brugere.
