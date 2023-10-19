@@ -18,7 +18,7 @@ Vores applikation er bygget på en tre-tier arkitektur for at sikre effektiv og 
 
 ![Library Management Arkitektur](URL TIL BILLEDET)
 
-(Indsæt et billede her, der viser den tre-tier arkitektur i din applikation.)
+![image](https://github.com/zain0581/Refleksionsopgave/assets/97877518/16369ad4-18b2-4ec2-9070-88250d5e398a)
 
 ## Sådan kommer du i gang
 
