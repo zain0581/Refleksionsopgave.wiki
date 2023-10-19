@@ -1,5 +1,5 @@
 1. Welcome to the Refleksionsopgave wiki!
- ### målpind
+ ### Målpind
 
  ### GUI-Programming    
  ### Test og Sikkerhed 
