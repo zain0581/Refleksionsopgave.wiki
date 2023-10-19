@@ -44,6 +44,8 @@ For at gøre vores biblioteksstyringsapplikation komplet har vi implementeret CR
 Disse funktioner giver bibliotekarer mulighed for nemt at administrere bibliotekets ressourcer og giver brugerne mulighed for at interagere med biblioteket på en sømløs måde.
 
 ## Bedste Praksis til Angular-UI'er
+![Udklip](https://github.com/zain0581/Refleksionsopgave/assets/97877518/09b8a8f1-1d2a-451a-b274-a09fdabe4868)
+
 
 - **Komponentgenbrug:** Design komponenter, der kan genbruges og er modulære. Genbrug af komponenter på tværs af forskellige dele af applikationen fremmer konsistens og vedligeholdelse.
 
