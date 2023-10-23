@@ -17,23 +17,6 @@ Skabe en løsning, der er fleksibel nok til at håndtere ændringer og skalérba
 ### **Effektiv Teknologianvendelse:**
 Udnytte moderne teknologier som Angular til frontendudvikling, ASP.NET til backend og Entity Framework som ORM til databaseinteraktion. Dette vil give os en robust og pålidelig applikation, der udnytter de nyeste teknologiske fremskridt.
 
-### **Integration af Eksterne Ressourcer:**
-Implementere integration med eksterne databaser og kilder for at berige bibliotekets samling, for eksempel ved at hente bogomslag og forfatteroplysninger fra offentlige databaser.
-
-### **Analytiske Værktøjer:**
-Indføre analytiske værktøjer og rapportgenerering for at hjælpe bibliotekarer med at forstå udlånsmønstre, bestandssundhed og brugernes præferencer.
-
-### **Mobilitet og Responsivitet:**
-Sikre, at systemet er fuldt ud responsivt, så det kan tilgås fra forskellige enheder, herunder computere, tablets og smartphones, for at imødekomme brugernes mobilitetsbehov.
-
-### **Dokumentation og Support:**
-Levere omfattende dokumentation og supportressourcer til både bibliotekarer og slutbrugere for at sikre en problemfri brugeroplevelse og effektiv support ved behov.
-
----
-
-*Notér: Disse "målpind" beskriver vores specifikke mål for projektet og dets funktioner. For at sikre overholdelse af disse mål, vil der blive udført omfattende tests og evalueringer under hele udviklingsprocessen.*
-
-Du kan tilføje yderligere detaljer til hver målpind for at gøre dem mere specifikke for dit projekt og sikre, at alle interessenter har en klar forståelse af, hvad der forventes at blive opnået.
 
 # Målpind: Library Management Web Application
 
