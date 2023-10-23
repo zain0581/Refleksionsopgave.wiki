@@ -18,12 +18,6 @@ Skabe en løsning, der er fleksibel nok til at håndtere ændringer og skalérba
 Udnytte moderne teknologier som Angular til frontendudvikling, ASP.NET til backend og Entity Framework som ORM til databaseinteraktion. Dette vil give os en robust og pålidelig applikation, der udnytter de nyeste teknologiske fremskridt.
 
 
-# Målpind: Library Management Web Application
-
-Velkommen til Målpind - din ultimative løsning til biblioteksstyring!
-
-jeg har udviklet en Biblotek Management webapplikation, der er udviklet ved hjælp af moderne og effektive teknologier samt en skalerbar arkitektur.
-
 ## Tre Tier Arkitektur
 
 Vores applikation er bygget på en tre-tier arkitektur for at sikre effektiv og struktureret håndtering af biblioteksressourcerne:
