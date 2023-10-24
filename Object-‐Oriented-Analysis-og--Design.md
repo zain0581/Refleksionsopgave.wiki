@@ -23,7 +23,6 @@
                V           V           V
    +---------------------------------------------+
    |   Process Book Addition and Update Database  |
-   |       Process Borrow and Return Transactions  |
    +---------------------------------------------+
                |
                V
