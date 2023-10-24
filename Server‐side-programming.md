@@ -2,10 +2,6 @@
 
 Velkommen til vores GitHub Wiki-side, der udforsker server-side programmering med ASP.NET. Server-side programmering er en afgørende del af webudvikling, hvor logik og dataforarbejdning udføres på serveren. I denne guide vil vi udforske ASP.NET og forklare begreber som controllere, API'er og vigtigheden af server-side programmering.
 
-## Solution Explore billede 
-![backend](https://github.com/zain0581/Refleksionsopgave/assets/97877518/ab3baa29-75a8-4a9a-a932-b943e6752f07)
-
-
 
 ## Introduktion til Server-side Programmering
 
@@ -38,5 +34,8 @@ I ASP.NET implementeres API'er ved hjælp af rammeværket ASP.NET Web API. Dette
 API'er i ASP.NET kan håndtere forskellige datatyper som JSON og XML, og de understøtter forskellige HTTP-metoder til at udføre CRUD-operationer på data.
 
 Server-side programmering med ASP.NET og brugen af API'er muliggør udvikling af robuste og skalerbare webapplikationer, der kan imødekomme en bred vifte af klientbehov.
+
+## Solution Explore billede 
+![backend](https://github.com/zain0581/Refleksionsopgave/assets/97877518/ab3baa29-75a8-4a9a-a932-b943e6752f07)
 
 *[Bemærk: Sørg for at konsultere officielle dokumentation og ressourcer for detaljerede instruktioner og eksempler til implementering af ASP.NET og API'er i din applikation.]*
