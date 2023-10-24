@@ -73,8 +73,6 @@ Her er et eksempel på, hvordan CRUD-operationer udføres i vores biblioteksstyr
 ### Eksempel på GUI med CRUD-Funktionalitet:
 ![frontend](https://github.com/zain0581/Refleksionsopgave/assets/97877518/f17c9ccc-76b0-4afe-b90f-ff006c69f71a)
 
-Disse funktioner giver bibliotekarer mulighed for nemt at administrere bibliotekets ressourcer, og brugerne kan interagere med biblioteket på en intuitiv og problemfri måde.
 
-*[Notér: Husk at inkludere det faktiske link til dit billede i stedet for "URL_TIL_DIT_BILLEDE". Tilpas yderligere teksten og tilføj flere eksempler efter behov for at fuldføre dokumentationen.]*
 
  
