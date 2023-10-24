@@ -71,7 +71,7 @@ Her er et eksempel på, hvordan CRUD-operationer udføres i vores biblioteksstyr
 - **Slet (Delete):** Hvis en bog skal fjernes fra biblioteket, kan administratoren klikke på "Slet". Dette udløser `deleteBook(id: number)` API-kaldet, som fjerner bogen fra databasen.
 
 ### Eksempel på GUI med CRUD-Funktionalitet:
-![CRUD Example](https://example.com/crud-example-screenshot.png)
+![frontend](https://github.com/zain0581/Refleksionsopgave/assets/97877518/f17c9ccc-76b0-4afe-b90f-ff006c69f71a)
 
 Disse funktioner giver bibliotekarer mulighed for nemt at administrere bibliotekets ressourcer, og brugerne kan interagere med biblioteket på en intuitiv og problemfri måde.
 
