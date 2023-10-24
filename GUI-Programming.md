@@ -18,20 +18,6 @@ Angular er et moderne og kraftfuldt front-end-framework, der anvendes til at udv
 
 - **Routing:** Tillader oprettelse af single-page applications (SPA) ved at navigere mellem forskellige visninger uden fulde sideindlæsninger.
 
-## Centrale Funktioner til Biblioteksstyrings-UI
-
-### Dynamiske UI-opdateringer
-
-Databindingen i Angular sikrer, at UI'en opdateres dynamisk, når den underliggende data ændres. Dette er særligt nyttigt for realtidsopdateringer, som f.eks. visning af tilgængelige bøger eller opdatering af brugerprofiler.
-
-### Routing
-
-Angulas kraftfulde router muliggør oprettelse af en single-page application (SPA)-oplevelse. Du kan navigere mellem forskellige visninger (f.eks. bogliste, brugerprofil) uden fulde sideindlæsninger, hvilket giver en smidig brugeroplevelse.
-
-### Formularer og Validering
-
-Angular tilbyder robuste mekanismer til formularhåndtering, herunder formularvalidering og fejlhåndtering. Du kan oprette komplekse formularer til opgaver som brugerregistrering eller bogtjek og sikre dataintegritet.
-
 ## Implementering af GUI og API Kommunikation
 
 ### GUI-Elementer og Funktioner:
