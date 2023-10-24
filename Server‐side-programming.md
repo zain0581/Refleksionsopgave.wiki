@@ -1,51 +1,37 @@
-its related to Asp.net web api 
+# Server-side Programmering med ASP.NET
 
+Velkommen til vores GitHub Wiki-side, der udforsker server-side programmering med ASP.NET. Server-side programmering er en afgørende del af webudvikling, hvor logik og dataforarbejdning udføres på serveren. I denne guide vil vi udforske ASP.NET og forklare begreber som controllere, API'er og vigtigheden af server-side programmering.
 
+## Introduktion til Server-side Programmering
 
+Server-side programmering refererer til processen med at udføre kode på serveren for at generere dynamisk indhold, håndtere databaser, autentificere brugere og administrere forretningslogik. Dette er afgørende for at skabe robuste, sikre og effektive webapplikationer.
 
+## Hvad er ASP.NET?
 
-# Frontend Implementering
+**ASP.NET** er et populært rammeværk udviklet af Microsoft til server-side programmering. Det giver udviklere mulighed for at bygge dynamiske og skalerbare webapplikationer ved hjælp af .NET-platformen. ASP.NET tilbyder værktøjer og strukturer til oprettelse af webapplikationer, webtjenester og web-API'er.
 
-Til frontend vil vi bruge Angular til at oprette brugergrænsefladen til biblioteksstyringsapplikationen. Angular giver os en komponentbaseret arkitektur, og vi vil oprette følgende komponenter:
+## Controller i ASP.NET
 
-- **Autentifikationskomponent:** Ansvarlig for brugerintegration, login og håndtering af autentifikationsopgaver.
-- **Dashboard-komponent:** Viser et overblik over brugerens bøger og porteføljepræstation.
-- **Tilføj Bogkomponent:** Tillader brugere at tilføje nye bøger til deres portefølje ved at angive relevante oplysninger.
-- **Rediger Bogkomponent:** Giver brugerne mulighed for at opdatere mængden og købsprisen for deres eksisterende beholdninger.
-- **Porteføljeanalysekomponent:** Leverer indblik og grafisk repræsentation af brugerens porteføljepræstation.
+En **controller** i ASP.NET refererer til en del af applikationen, der håndterer HTTP-anmodninger fra klienten. Den modtager anmodninger, udfører nødvendig behandling og returnerer et svar til klienten. Controllere spiller en central rolle i at organisere og koordinere en applikations logik.
 
-# Backend Implementering (ASP.NET Web API)
+## Hvad er en API (Application Programming Interface) i Backend?
 
-I backend-implementeringen vil vi bruge ASP.NET Web API til at håndtere HTTP-anmodninger fra frontend og udføre de nødvendige operationer.
+En **API** er et sæt regler og definitioner, der tillader forskellige softwareapplikationer at kommunikere med hinanden. Inden for backend-udvikling refererer en API ofte til et sæt slutpunkter eller URL'er, som klientapplikationer kan anmode om at få adgang til serverressourcer eller udføre specifikke handlinger.
 
-- **Autentifikationscontroller:** Håndterer brugerregistrering, login og autentifikationsopgaver.
-- **Bogcontroller:** Håndterer CRUD-operationer for styring af brugerens bogportefølje.
+API'er i backend muliggør:
 
-# Database Implementering (SQL Server med Entity Framework)
+- **Dataveksling:** Klienter kan anmode om data fra serveren i form af JSON eller XML, hvilket muliggør effektiv informationsudveksling.
 
-Til databasestyring vil vi bruge SQL Server og Entity Framework. Vi vil oprette følgende tabeller:
+- **Anmodningshåndtering:** API'en kan håndtere forskellige typer anmodninger såsom GET (til at hente data), POST (til at oprette data), PUT (til at opdatere data) og DELETE (til at slette data).
 
-- **Brugertabel:** Gemmer brugeroplysninger, inklusive brugernavn, adgangskoder og autentificering.
-- **Bogtabel:** Gemmer oplysninger om forskellige bøger, såsom titel, forfatter og antal tilgængelige eksemplarer.
+- **Sikkerhed:** API'er kan implementere sikkerhedsmekanismer såsom autentificering og autorisering for at beskytte data og ressourcer.
 
-# Ekstern API-integration
+## Implementering af API i ASP.NET
 
-Vi vil integrere med en ekstern API, der giver realtidsoplysninger om bøger. Denne API vil blive brugt til at hente de seneste priser og præstationsmålinger for forskellige bøger.
+I ASP.NET implementeres API'er ved hjælp af rammeværket ASP.NET Web API. Dette rammeværk gør det nemt at oprette HTTP-baserede tjenester, der kan betjene forskellige klientapplikationer, herunder webapplikationer, mobilapps og andre tjenester.
 
-# Autentifikation og Sikkerhed
+API'er i ASP.NET kan håndtere forskellige datatyper som JSON og XML, og de understøtter forskellige HTTP-metoder til at udføre CRUD-operationer på data.
 
-Brugerautentifikation vil implementere sessionsopbevaring for at håndtere brugersessioner sikkert og forhindre uautoriseret adgang til følsomme oplysninger.
+Server-side programmering med ASP.NET og brugen af API'er muliggør udvikling af robuste og skalerbare webapplikationer, der kan imødekomme en bred vifte af klientbehov.
 
-# Fejlhåndtering og Validering
-
-Applikationen vil omfatte fejlhåndteringsmekanismer for at håndtere uventede fejl og give meningsfulde fejlbeskeder til brugerne. Indtastningsvalidering vil blive håndhævet for at sikre dataintegritet og forhindre ugyldige data i at blive gemt i databasen.
-
-# Databasestruktur
-
-Eksempel på tilgang til oprettelse af SQL Server-database med Entity Framework i ASP.NET Web API:
-
-1. Opret en entitetsklasse for bog.
-2. Opret DbContext-klasse og konfigurer forbindelsesstrengen.
-3. Konfigurer forbindelsesstrengen i appsettings.json.
-4. Konfigurer tjenestemetoden i opstarten.
-5. Migration og oprettelse af database.
+*[Bemærk: Sørg for at konsultere officielle dokumentation og ressourcer for detaljerede instruktioner og eksempler til implementering af ASP.NET og API'er i din applikation.]*
