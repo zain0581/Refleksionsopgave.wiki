@@ -2,7 +2,7 @@ Its realted to the Design process
 
 
                   +----------------------------------------+
-                  |            Library Management           |
+                  |            Library Management          |
                   |                System                  |
                   +----------------------------------------+
                              |
@@ -24,15 +24,10 @@ Its realted to the Design process
      +----------------+ +-----------------+
                |           |           |
                V           V           V
-
-
    +---------------------------------------------+
    |   Process Book Addition and Update Database  |
-   |       Process Borrow and Return Transactions  |
+   |       Process Borrow and Return Transactions |
    +---------------------------------------------+
-
-
-
                |
                V
        +----------------------+
