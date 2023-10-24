@@ -50,13 +50,9 @@ Angular tilbyder robuste mekanismer til formularhåndtering, herunder formularva
 
 - **Tjenester:** Angular-tjenester bruges til at organisere og genbruge kode. Tjenester håndterer API-kald og forretningslogik, såsom bogoprettelse, -opdatering og -sletning. Tjenesterne sikrer en struktureret og vedligeholdelsesvenlig kodebase.
 
-## Teknisk Implementering og Databasestruktur:
+## API til book component :
 
-**Database Struktur:**
-
-![Database Schema](URL_TIL_DIT_BILLEDE)
-
-Dette diagram viser den overordnede struktur af databasen, inklusive tabeller for brugere, bøger og deres egenskaber.
+![API](https://github.com/zain0581/Refleksionsopgave/assets/97877518/36d0f621-357a-477e-8b37-965c5aefd248)
 
 ## Eksempel på CRUD-Funktionalitet:
 
