@@ -7,9 +7,6 @@ Velkommen til vores GitHub Wiki-side, der udforsker server-side programmering me
 
 Server-side programmering refererer til processen med at udføre kode på serveren for at generere dynamisk indhold, håndtere databaser, autentificere brugere og administrere forretningslogik. Dette er afgørende for at skabe robuste, sikre og effektive webapplikationer.
 
-## Hvad er ASP.NET?
-
-ASP.NET er et populært rammeværk udviklet af Microsoft til server-side programmering. Det giver udviklere mulighed for at bygge dynamiske og skalerbare webapplikationer ved hjælp af .NET-platformen. ASP.NET tilbyder værktøjer og strukturer til oprettelse af webapplikationer, webtjenester og web-API'er.
 
 ## Controller i ASP.NET
 
