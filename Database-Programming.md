@@ -37,19 +37,22 @@ Når du arbejder med ASP.NET og Entity Framework, oprettes og administreres data
 Følgende er et eksempel på, hvordan en entitet og dens relation kan defineres ved hjælp af Entity Framework i ASP.NET:
 
 ```csharp
-public class Customer
+public class Book
 {
-    public int CustomerId { get; set; }
-    public string Name { get; set; }
-    public virtual ICollection<Order> Orders { get; set; }
+        public int Id { get; set; }
+        public string Title { get; set; }
+        public string Description { get; set; }
+        public DateTime ReleaseDate { get; set; }
+        public List<Genre> Genre { get; set; }
+        public List<ReservedBook> ReservedBook { get; set; }
+        public List<BorrowedBook> BorrowedBook { get; set; }
 }
 
-public class Order
+public class Genre
 {
-    public int OrderId { get; set; }
-    public DateTime OrderDate { get; set; }
-    public int CustomerId { get; set; }
-    public virtual Customer Customer { get; set; }
+        public int Id { get; set; }
+        public string Name { get; set; }
+        public List<Book> Book { get; set; }
 }
 
 
