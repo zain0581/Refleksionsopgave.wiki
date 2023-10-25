@@ -25,7 +25,3 @@ Applikationen er bygget på en tre-tier arkitektur for at sikre effektiv og stru
 ## Arkitekturbillede
 
 ![Arkitekturbillede](https://github.com/zain0581/Refleksionsopgave/assets/97877518/16369ad4-18b2-4ec2-9070-88250d5e398a)
-
-Denne arkitektur muliggør en struktureret, effektiv og brugervenlig håndtering af biblioteksressourcer og understøtter alle nødvendige funktioner fra brugerinteraktion til databasestyring.
-
-*[Bemærk: Yderligere tekniske detaljer og dokumentation om vores implementering kan findes i projektets kodebase og dokumentation.]*
