@@ -1,4 +1,14 @@
-                  +----------------------------------------+
+## ER/Diagram
+![db_diagram](https://github.com/zain0581/Refleksionsopgave/assets/97877518/ccd6d185-835d-4283-a9f0-ed2b51b865da)
+
+
+
+
+
+
+## Flow chart
+
+                 +----------------------------------------+
                   |            Library Management           |
                   |                System                  |
                   +----------------------------------------+
