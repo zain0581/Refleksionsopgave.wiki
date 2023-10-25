@@ -41,3 +41,6 @@ Server-side programmering med ASP.NET og brugen af API'er muliggør udvikling af
 ## billlede fra swagger
 ![swagger](https://github.com/zain0581/Refleksionsopgave/assets/97877518/9c6a5ed6-349a-4db3-8f9c-22fcd5768fa9)
 
+
+![Udklip](https://github.com/zain0581/Refleksionsopgave/assets/97877518/d3d92cea-c478-477d-9483-a10a3f76286f)
+
