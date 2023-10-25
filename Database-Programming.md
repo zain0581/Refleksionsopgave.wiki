@@ -18,11 +18,11 @@ Database programmering med ASP.NET indebærer oprettelse, opdatering, sletning o
 
 - **Øget Produktivitet:** Ved at reducere mængden af ​​boilerplate-kode øger Entity Framework produktiviteten ved udviklingen af databaserelaterede funktioner.
 
-## Code First Tilgang
+## Code First Tilgang og Migrations
 
 **Code First-tilgangen** i Entity Framework tillader udviklere at definere databasemodellen ved hjælp af kode, primært klasser og attributter, i stedet for at bruge en visuel designer eller XML-konfiguration. Denne tilgang giver mere kontrol over databasen og dens relationer og er især nyttig, når udviklerne allerede har en eksisterende domænemodel.
 
-Her er et eksempel på, hvordan man definerer entiteter ved hjælp af Code First-tilgang:
+### Eksempel på Entiteter med Code First-tilgang:
 
 ```csharp
 public class Book
@@ -43,10 +43,28 @@ public class Genre
     public List<Book> Books { get; set; }
 }
 
+## DatabaseContext Klasse
 
+I Entity Framework Code First-tilgangen defineres databasen ved hjælp af en klasse kaldet DatabaseContext. Denne klasse er en underklasse af DbContext og indeholder egenskaber, der repræsenterer tabellerne i databasen. Her er et eksempel på en DatabaseContext-klasse:
 
-## Billede af ER/DIAGRAM
+```csharp
+namespace H3_Library.DAL.Database
+{
+    public class DatabaseContext : DbContext
+    {
+        public DatabaseContext(DbContextOptions<DatabaseContext> options) : base(options)
+        {
+        }
 
-![db_diagram](https://github.com/zain0581/Refleksionsopgave/assets/97877518/f4f6f003-f5e4-44ef-8b3d-0c0a2a3d0bc2)
+        public DbSet<Book> Books { get; set; }
+        public DbSet<Account> Accounts { get; set; }
+        public DbSet<BorrowedBook> BorrowedBooks { get; set; }
+        public DbSet<ReservedBook> ReservedBooks { get; set; }
+        public DbSet<Author> Authors { get; set; }
+        public DbSet<Genre> Genres { get; set; }
+    }
+}
 
+Databaser programmeret ved hjælp af ASP.NET og Entity Framework med Code First-tilgang og migrations muliggør effektiv datamanipulation, versionering og vedligeholdelse af databaser over tid.
 
+*[Bemærk: Yderligere detaljer og best practices for Code First-tilgang, migrations og DatabaseContext-klassen kan findes i officielle dokumentation og ressourcer.]*
