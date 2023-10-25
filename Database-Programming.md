@@ -10,13 +10,12 @@ Database programmering med ASP.NET indebærer oprettelse, opdatering, sletning o
 
 **Entity Framework** er et objekt-relationalt mapper (ORM) værktøj udviklet af Microsoft. Det giver udviklere mulighed for at arbejde med databaser ved hjælp af objektorienterede koncepter, hvilket gør det lettere at håndtere og manipulere data. Entity Framework kan integreres med ASP.NET-applikationer og giver en abstraktion af databaseoperationer.
 
-### Fordele ved Entity Framework:
-
-- **Objektorienteret Programmering:** Entity Framework lader udviklere arbejde med databaser som objekter, hvilket gør det mere naturligt for dem, der allerede er bekendt med objektorienteret programmering.
-
-- **Abstraktion af Databasen:** Entity Framework abstraherer kompleksiteten af ​​at skrive SQL-forespørgsler og tilbyder en mere struktureret tilgang til at arbejde med databaser.
-
-- **Øget Produktivitet:** Ved at reducere mængden af ​​boilerplate-kode øger Entity Framework produktiviteten ved udviklingen af databaserelaterede funktioner.
+## Eksempler på kodetilgang til at oprette sql-serverdatabase med Entity framework i Asp.net web API.
+     1. Opret en enhedsklasse
+     2. Opret DbContext-klasse og konfigurer forbindelsesstrengen.
+     3. Konfigurer forbindelsesstrengen i appindstillinger. json
+     4. Konfigurer tjenester metode i opstarts
+     5. Migration og oprettelse af database.
 
 ## Code First Tilgang og Migrations
 
