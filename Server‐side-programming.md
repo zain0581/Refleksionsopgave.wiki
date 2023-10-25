@@ -9,7 +9,7 @@ Server-side programmering refererer til processen med at udføre kode på server
 
 ## Hvad er ASP.NET?
 
-**ASP.NET** er et populært rammeværk udviklet af Microsoft til server-side programmering. Det giver udviklere mulighed for at bygge dynamiske og skalerbare webapplikationer ved hjælp af .NET-platformen. ASP.NET tilbyder værktøjer og strukturer til oprettelse af webapplikationer, webtjenester og web-API'er.
+ASP.NET er et populært rammeværk udviklet af Microsoft til server-side programmering. Det giver udviklere mulighed for at bygge dynamiske og skalerbare webapplikationer ved hjælp af .NET-platformen. ASP.NET tilbyder værktøjer og strukturer til oprettelse af webapplikationer, webtjenester og web-API'er.
 
 ## Controller i ASP.NET
 
@@ -17,7 +17,7 @@ En **controller** i ASP.NET refererer til en del af applikationen, der håndtere
 
 ## Hvad er en API (Application Programming Interface) i Backend?
 
-En **API** er et sæt regler og definitioner, der tillader forskellige softwareapplikationer at kommunikere med hinanden. Inden for backend-udvikling refererer en API ofte til et sæt slutpunkter eller URL'er, som klientapplikationer kan anmode om at få adgang til serverressourcer eller udføre specifikke handlinger.
+En API er et sæt regler og definitioner, der tillader forskellige softwareapplikationer at kommunikere med hinanden. Inden for backend-udvikling refererer en API ofte til et sæt slutpunkter eller URL'er, som klientapplikationer kan anmode om at få adgang til serverressourcer eller udføre specifikke handlinger.
 
 API'er i backend muliggør:
 
