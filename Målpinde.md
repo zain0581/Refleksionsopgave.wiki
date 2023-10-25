@@ -8,7 +8,7 @@ Velkommen til vores Biblioteksstyringsprojekt Wiki-side! Denne side udforsker vo
 - **Udlån og Aflevering:** Implementeret funktionalitet til at låne og aflevere bøger.
 - **Reservation:** Muliggør reservation af bøger.
 
-## Effektiv Teknologianvendelse
+## Teknologianvendelse
 
 Vi har udnyttet moderne teknologier som Angular til frontendudvikling, ASP.NET til backend og Entity Framework som ORM til databaseinteraktion.
 
