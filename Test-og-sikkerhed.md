@@ -16,15 +16,14 @@ Velkommen til vores GitHub Wiki-side, der udforsker testning og sikkerhed i C# v
 
 - **Parallelt Kørsel af Tests:** xUnit understøtter parallel kørsel af tests, hvilket kan reducere samlet testtid for større projekter.
 
-### Eksempel på en xUnit Test:
 
-Her er et eksempel på en simpel xUnit-test i C#:
 
-# Testning af BookRepository i C# med xUnit
+## Testning af BookRepository 
 
 I denne vejledning vil vi demonstrere, hvordan man udfører testning af en `BookRepository` klasse ved hjælp af xUnit. Vi antager, at du allerede har oprettet en `BookRepository` klasse, der implementerer databaselogikken. Vi vil skrive en testmetode, der tester `GetAllBooks` metoden i `BookRepository`.
 
 Følgende kodeeksempel viser, hvordan du kan udføre testning af `GetAllBooks` metoden ved hjælp af en in-memory database til formålet.
+
 
 ```csharp
 using Microsoft.EntityFrameworkCore;
@@ -67,3 +66,4 @@ namespace H3_Library.XTest
     }
 }
 
+I denne testmetode anvender vi UseInMemoryDatabase til at oprette en in-memory database til testformål. Vi initialiserer derefter denne database med et par bogposter og tester, om GetAllBooks metoden returnerer en liste med bøger.
