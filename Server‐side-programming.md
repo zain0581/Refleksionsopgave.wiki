@@ -38,4 +38,6 @@ Server-side programmering med ASP.NET og brugen af API'er muliggør udvikling af
 ## Solution Explore billede 
 ![backend](https://github.com/zain0581/Refleksionsopgave/assets/97877518/ab3baa29-75a8-4a9a-a932-b943e6752f07)
 
-*[Bemærk: Sørg for at konsultere officielle dokumentation og ressourcer for detaljerede instruktioner og eksempler til implementering af ASP.NET og API'er i din applikation.]*
+## billlede fra swagger
+![swagger](https://github.com/zain0581/Refleksionsopgave/assets/97877518/9c6a5ed6-349a-4db3-8f9c-22fcd5768fa9)
+
