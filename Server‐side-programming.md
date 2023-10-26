@@ -1,6 +1,6 @@
 # Server-side Programmering med ASP.NET
 
-Velkommen til vores GitHub Wiki-side, der udforsker server-side programmering med ASP.NET. Server-side programmering er en afgørende del af webudvikling, hvor logik og dataforarbejdning udføres på serveren. I denne guide vil vi udforske ASP.NET og forklare begreber som controllere, API'er og vigtigheden af server-side programmering.
+Server-side programmering er en afgørende del af webudvikling, hvor logik og dataforarbejdning udføres på serveren. I denne guide vil vi udforske ASP.NET og forklare begreber som controllere, API'er og vigtigheden af server-side programmering.
 
 
 ## Introduktion til Server-side Programmering
