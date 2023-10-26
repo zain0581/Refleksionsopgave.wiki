@@ -1,10 +1,7 @@
-Its related unit testing concept for this
-
-
 
 # Biblioteksstyringssystem - GUI-Programmering med Angular
 
-Velkommen til vores GitHub Wiki-side, der udforsker GUI-programmering med Angular-frameworket til biblioteksstyringssystemer. Her vil vi udforske, hvordan man udnytter Angular til at skabe interaktive og brugervenlige brugergrænseflader (GUI) til din biblioteksstyringsapplikation.
+GUI-programmering med Angular-frameworket til biblioteksstyringssystemer. Her vil vi udforske, hvordan man udnytter Angular til at skabe interaktive og brugervenlige brugergrænseflader (GUI) til din biblioteksstyringsapplikation.
 
 ## Introduktion til Angular
 
