@@ -3,10 +3,6 @@
 Server-side programmering er en afgørende del af webudvikling, hvor logik og dataforarbejdning udføres på serveren. I denne guide vil vi udforske ASP.NET og forklare begreber som controllere, API'er og vigtigheden af server-side programmering.
 
 
-## Introduktion til Server-side Programmering
-
-Server-side programmering refererer til processen med at udføre kode på serveren for at generere dynamisk indhold, håndtere databaser, autentificere brugere og administrere forretningslogik. Dette er afgørende for at skabe robuste, sikre og effektive webapplikationer.
-
 
 ## Solution Explore billede 
 ![backend](https://github.com/zain0581/Refleksionsopgave/assets/97877518/ab3baa29-75a8-4a9a-a932-b943e6752f07)
