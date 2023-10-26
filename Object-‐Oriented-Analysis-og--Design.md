@@ -13,7 +13,7 @@ Ved at oprette klassebiblioteker med genanvendelige objekter kan udviklere genbr
 
 - **Polymorfisme:** Polymorfisme gør det muligt for objekter af forskellige klasser at reagere på samme metodekald på deres egen unikke måde.
 
-- **Abstraktion:** Abstraktion indebærer at fokusere på de væsentlige træk i et objekt og ignorere irrelevante detaljer.
+- **Abstraktion:** (Skujle info)  gøre program nem at bruge Abstraktion indebærer at fokusere på de væsentlige træk i et objekt og ignorere irrelevante detaljer.
 
 
 
