@@ -3,11 +3,9 @@
 Objektorienteret Analyse og Design (OOAD) er en metode til at analysere og designe et system ved at fokusere på objekter og klasser.
 
 ## Forståelse af Systemet
-OOAD muliggør dybdegående forståelse af systemet ved at opdele det i mindre, genkendelige enheder (objekter). Dette gør det lettere at identificere og løse komplekse problemer.
-
+OOAD muliggør dybdegående forståelse af systemet ved at opdele det i mindre, genkendelige enheder (objekter).
 ## Genbrug af Kode
 Ved at oprette klassebiblioteker med genanvendelige objekter kan udviklere genbruge kode. 
-
 
 ### Grundlæggende Koncepter i OOAD:
 
