@@ -1,6 +1,6 @@
 # Database Programmering med ASP.NET og Entity Framework
 
- Database Programmering med ASP.NET og Entity Framework. Denne vejledning dækker, hvordan man arbejder med databaser ved hjælp af ASP.NET og Entity Framework og introducerer begreberne Code First-tilgang.
+Database Programmering med ASP.NET og Entity Framework. Denne vejledning dækker, hvordan man arbejder med databaser ved hjælp af ASP.NET og Entity Framework og introducerer begreberne Code First-tilgang.
 
 ## Introduktion til Database Programmering med ASP.NET
 
