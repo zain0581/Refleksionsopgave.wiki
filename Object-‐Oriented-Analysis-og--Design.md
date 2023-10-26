@@ -11,14 +11,13 @@ Ved at oprette klassebiblioteker med genanvendelige objekter kan udviklere genbr
 
 ### Grundlæggende Koncepter i OOAD:
 
-- **Klasser og Objekter:** Klasser definerer objekternes egenskaber og adfærd. Objekter er konkrete instanser af klasser.
+- **Klasser og Objekter:** Klasser definerer objekternes egenskaber og adfærd.
 
 - **Nedarvning:** Nedarvning tillader en klasse at arve egenskaber og metoder fra en anden klasse. Dette fremmer genbrug af kode og etablerer hierarkier mellem klasser.
 
-- **Polymorfisme:** Polymorfisme gør det muligt for objekter af forskellige klasser at reagere på samme metodekald på deres egen unikke måde. Dette øger fleksibiliteten i systemet.
+- **Polymorfisme:** Polymorfisme gør det muligt for objekter af forskellige klasser at reagere på samme metodekald på deres egen unikke måde.
 
-- **Abstraktion:** Abstraktion indebærer at fokusere på de væsentlige træk i et objekt og ignorere irrelevante detaljer. Dette hjælper med at reducere kompleksiteten og forbedre forståelsen af systemet.
-
+- **Abstraktion:** Abstraktion indebærer at fokusere på de væsentlige træk i et objekt og ignorere irrelevante detaljer.
 
 
 
@@ -55,3 +54,7 @@ Ved at oprette klassebiblioteker med genanvendelige objekter kan udviklere genbr
      +----------------+ +-----------------+
                |           |           |
                V           V           V
+     +----------------+ +-----------------+
+     |    Book Added  | |   Book Boorwed  |
+     +----------------+ +-----------------+
+
