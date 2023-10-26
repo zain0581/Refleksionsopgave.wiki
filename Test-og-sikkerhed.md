@@ -64,4 +64,6 @@ namespace H3_Library.XTest
     }
 }
 ```
-I denne testmetode anvender vi UseInMemoryDatabase til at oprette en in-memory database til testformål. Vi initialiserer derefter denne database med et par bogposter og tester, om GetAllBooks metoden returnerer en liste med bøger.
+##
+I denne testmetode anvender vi UseInMemoryDatabase til at oprette en in-memory database til testformål.
+Vi initialiserer derefter denne database med et par bogposter og tester, om GetAllBooks metoden returnerer en liste med bøger.
