@@ -8,6 +8,8 @@ Server-side programmering er en afgørende del af webudvikling, hvor logik og da
 Server-side programmering refererer til processen med at udføre kode på serveren for at generere dynamisk indhold, håndtere databaser, autentificere brugere og administrere forretningslogik. Dette er afgørende for at skabe robuste, sikre og effektive webapplikationer.
 
 
+## Solution Explore billede 
+![backend](https://github.com/zain0581/Refleksionsopgave/assets/97877518/ab3baa29-75a8-4a9a-a932-b943e6752f07)
 ## Controller i ASP.NET
 
 En **controller** i ASP.NET refererer til en del af applikationen, der håndterer HTTP-anmodninger fra klienten. Den modtager anmodninger, udfører nødvendig behandling og returnerer et svar til klienten. Controllere spiller en central rolle i at organisere og koordinere en applikations logik.
@@ -32,8 +34,7 @@ API'er i ASP.NET kan håndtere forskellige datatyper som JSON og XML, og de unde
 
 Server-side programmering med ASP.NET og brugen af API'er muliggør udvikling af robuste og skalerbare webapplikationer, der kan imødekomme en bred vifte af klientbehov.
 
-## Solution Explore billede 
-![backend](https://github.com/zain0581/Refleksionsopgave/assets/97877518/ab3baa29-75a8-4a9a-a932-b943e6752f07)
+
 
 ## billlede fra swagger
 ![swagger](https://github.com/zain0581/Refleksionsopgave/assets/97877518/9c6a5ed6-349a-4db3-8f9c-22fcd5768fa9)
