@@ -7,6 +7,10 @@ Velkommen til vores Biblioteksstyringsprojekt Wiki-side! Denne side udforsker vo
 - **Oprettelse, Redigering og Sletning (CRUD):** Systemet giver mulighed for at tilføje, redigere og fjerne bøger.
 - **Udlån og Aflevering:** Implementeret funktionalitet til at låne og aflevere bøger.
 - **Reservation:** Muliggør reservation af bøger.
+- **Login:**funktionalitet.
+- **Signup:**funktionalitet.
+
+
 
 ## Teknologianvendelse
 
