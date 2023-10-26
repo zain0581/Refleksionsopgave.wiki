@@ -20,7 +20,6 @@ API'er i backend muliggør:
 
 - **Anmodningshåndtering:** API'en kan håndtere forskellige typer anmodninger såsom GET (til at hente data), POST (til at oprette data), PUT (til at opdatere data) og DELETE (til at slette data).
 
-- **Sikkerhed:** API'er kan implementere sikkerhedsmekanismer såsom autentificering og autorisering for at beskytte data og ressourcer.
 
 ## Implementering af API i ASP.NET
 
@@ -28,7 +27,7 @@ I ASP.NET implementeres API'er ved hjælp af rammeværket ASP.NET Web API. Dette
 
 API'er i ASP.NET kan håndtere forskellige datatyper som JSON og XML, og de understøtter forskellige HTTP-metoder til at udføre CRUD-operationer på data.
 
-Server-side programmering med ASP.NET og brugen af API'er muliggør udvikling af robuste og skalerbare webapplikationer, der kan imødekomme en bred vifte af klientbehov.
+
 
 
 
