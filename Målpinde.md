@@ -1,6 +1,6 @@
 # Målpind for Biblioteksstyringsprojektet
 
- Biblioteksstyringsprojekt Wiki-side! Denne side udforsker  biblioteksstyringswebapplikation, udviklet ved hjælp af moderne teknologier og en skalerbar arkitektur. Vores mål med dette projekt har været at opbygge en brugervenlig og effektiv applikation til håndtering af biblioteksressourcer.
+ Biblioteksstyringsprojekt er udviklet ved hjælp af moderne teknologier og en skalerbar arkitektur. Mit mål med dette projekt har været at bygge en brugervenlig og effektiv applikation til håndtering af biblioteksressourcer.
 
 ## Effektiv Ressourcestyring
 
