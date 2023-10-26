@@ -1,12 +1,10 @@
 # Test og Sikkerhed i C# med xUnit
+Testning og sikkerhed i C# ved hjælp af xUnit. Denne vejledning dækker grundlæggende koncepter inden for testning og sikkerhed i C# og demonstrerer brugen af xUnit, et populært testrammeværk til .NET-applikationer.
 
-Velkommen til vores GitHub Wiki-side, der udforsker testning og sikkerhed i C# ved hjælp af xUnit. Denne vejledning dækker grundlæggende koncepter inden for testning og sikkerhed i C# og demonstrerer brugen af xUnit, et populært testrammeværk til .NET-applikationer.
-
-## Testning i C# med xUnit
 
 ### Hvad er xUnit?
 
-**xUnit** er et open-source testrammeværk til .NET-applikationer, der bruges til at skrive og køre automatiserede tests i C#. xUnit følger principperne for behavior-driven development (BDD) og gør det muligt for udviklere at skrive tests til deres kodebase for at sikre, at den opfører sig som forventet.
+**xUnit** er et open-source testrammeværk til .NET-applikationer, der bruges til at test en  methode  af gang i fx Repo layer, Service Layer og Controller
 
 ### Fordele ved xUnit:
 
